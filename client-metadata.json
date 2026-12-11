@@ -1,0 +1,17 @@
+{
+  "client_id": "https://prinhowl.github.io/howl-money-oauth-metadata/client-metadata.json",
+  "client_name": "Howl Money",
+  "client_uri": "https://prinhowl.github.io/howl-money-oauth-metadata/",
+  "application_type": "native",
+  "redirect_uris": [
+    "http://127.0.0.1:64391/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
